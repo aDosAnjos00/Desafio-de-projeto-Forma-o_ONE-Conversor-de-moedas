@@ -37,7 +37,11 @@ public class ExchangeRateService {
             HttpResponse<String> response =
                     client.send(request, HttpResponse.BodyHandlers.ofString());
 
-            if (response.statusCode() != 200){
+            if (response.statusCode() == 404) {
+                throw new ApiException("Moeda de origem inválida.");
+            }
+
+            if (response.statusCode() != 200) {
                 throw new ApiException("Erro na API. Status: " + response.statusCode());
             }
 
