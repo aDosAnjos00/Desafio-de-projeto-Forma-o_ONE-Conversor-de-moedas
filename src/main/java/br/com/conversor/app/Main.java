@@ -21,8 +21,8 @@ public class Main {
         double value = sc.nextDouble();
 
         try {
-          double result = service.convert(value, from, to);
-          System.out.printf("Resultado: %.2f %s%n", result, to);
+            double result = service.convert(value, from, to);
+            System.out.printf("Resultado: %.2f %s%n", result, to);
         } catch (Exception e) {
             System.out.println("Erro: " + e.getMessage());
         }
