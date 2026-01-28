@@ -103,12 +103,4 @@ CNY (Yuan Chinês)
 👤 Autor
 
 Desenvolvido por Alisson Dos Anjos De Jesus
-Curso: Bacharelado em Engenharia de Software
-
-
-
-
-
-
-
-
+Projeto do programa Oracle Next Education + Alura
