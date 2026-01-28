@@ -1,4 +1,8 @@
 package br.com.conversor.exception;
 
-public class ApiException {
+public class ApiException extends RuntimeException {
+
+    public ApiException(String message) {
+        super(message);
+    }
 }

@@ -1,10 +1,9 @@
 package br.com.conversor.model;
 
 import com.google.gson.annotations.SerializedName;
-
 import java.util.Map;
 
-public class ExchageResponse {
+public class ExchangeResponse {
 
     @SerializedName("Conversion_rates")
     private Map<String, Double> conversionRates;
